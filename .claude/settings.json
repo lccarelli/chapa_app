@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter *)",
+      "Bash(dart *)",
+      "Bash(git status)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git checkout *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git branch *)",
+      "Bash(gh *)",
+      "Bash(brew install *)",
+      "Bash(brew list *)",
+      "Bash(ls *)",
+      "Bash(find * -name *)",
+      "Bash(cat pubspec.yaml)",
+      "Bash(cat pubspec.lock)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(flutter clean)"
+    ]
+  }
+}
